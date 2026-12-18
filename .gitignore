@@ -7,3 +7,5 @@ site/node_modules/
 .wrangler/
 site/public/TramWidget.js
 site/public/tram-widget-source.zip
+.dev.vars*
+!.dev.vars.example
